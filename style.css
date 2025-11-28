@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+   box-sizing: border-box;
+}
+
+.container{
+    background-color: red;
+    width:400px;
+    height: 400px;
+    display: grid;
+
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+
+    row-gap: 1em;
+}
+
+.child{
+    background-color:gold;
+    width:50px;
+    height:50px;
+}
+
+.child4{
+    grid-column-start: 5;
+    grid-column-end: 7;
+    grid-row-start: 4;
+    grid-row-end: 7;
+}
